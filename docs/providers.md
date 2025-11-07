@@ -547,4 +547,4 @@ llm:
 
 Start with `provider: auto` and the default models. Once you know what you're building, pick specific models for specific tasks. The expensive models aren't always better - GPT-4o-mini and Claude Haiku handle most tasks just fine.
 
-Next: [MCP Integration](/mcp/) - Give your agents actual abilities beyond just talking.
+Next: [MCP Integration](/mcp) - Give your agents actual abilities beyond just talking.
