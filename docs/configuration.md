@@ -589,4 +589,4 @@ logging:
 | `file`   | path    | `null`   | Optional path to a file for log output.   |
 | `colored`| boolean | `true`   | Enables colored output for `pretty` format. |
 
-Next up: [LLM Providers](/providers/) - the details on configuring different models and dealing with their quirks.
+Next up: [LLM Providers](/providers) - the details on configuring different models and dealing with their quirks.

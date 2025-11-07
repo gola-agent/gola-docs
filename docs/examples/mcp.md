@@ -483,4 +483,4 @@ Combine MCP tools with knowledge bases for enhanced capabilities
 
 This MCP example transforms a basic conversational agent into a capable development assistant with real-world tool access.
 
-Next: See the [RAG Agent Example](/examples/rag) to add knowledge base capabilities.
+Next: See the [RAG Agent Example](/rag) to add knowledge base capabilities.

@@ -187,14 +187,14 @@ Now your agent knows what time it is. Add more MCP servers for file access, web 
 
 Don't have Python or Node installed? Gola can download them automatically when needed for MCP servers. Your agents become truly portable—they work anywhere Gola runs.
 
-Learn more: **[Runtime Auto-Download](/runtime-autodownload/)**
+Learn more: **[Runtime Auto-Download](/runtime-autodownload)**
 
 ## What's Next?
 
-- **[Configuration](/configuration/)** - All the knobs and dials
+- **[Configuration](/configuration)** - All the knobs and dials
 - **[Examples](/examples/)** - Working agents you can copy
-- **[MCP Integration](/mcp/)** - Hook up tools and services
-- **[RAG Integration](/rag/)** - Feed your agent documents
+- **[MCP Integration](/mcp)** - Hook up tools and services
+- **[RAG Integration](/rag)** - Feed your agent documents
 
 ## Common Issues
 
